@@ -31,6 +31,7 @@ A curated list of free and open-source tools for small businesses: invoicing, CR
 ## Shipping and fulfillment
 
 - [Saasnm Shipping Label Maker](https://saasnm.com/shipping-label/) - Free online shipping label maker.
+- [Seller Tool Shed Dimensional Weight Calculator](https://sellertoolshed.com/dimensional-weight-calculator/) - Compare a parcel’s actual and dimensional weight using its dimensions and the carrier divisor.
 
 ## Branding and naming
 
