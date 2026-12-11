@@ -7,6 +7,7 @@ A curated list of free and open-source tools for small businesses: invoicing, CR
 ## Invoicing and accounting
 
 - [Akaunting](https://akaunting.com/) - Open-source, self-hostable accounting software.
+- [Doc Tool Shed](https://doctoolshed.com/invoice/) - Create an itemized invoice with calculated totals and download it as Word or PDF.
 - [Invoice Ninja](https://invoiceninja.com/) - Open-source invoicing and billing platform.
 - [Saasnm Invoice Generator](https://saasnm.com/invoice-creation/) - Free online invoice generator with customizable details.
 - [Wave](https://www.waveapps.com/) - Free core invoicing and accounting for small businesses (some features are paid).
