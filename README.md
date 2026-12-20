@@ -39,6 +39,7 @@ A curated list of free and open-source tools for small businesses: invoicing, CR
 ## AI and productivity
 
 - [LibreOffice](https://www.libreoffice.org/) - Free and open-source office suite.
+- [ReMynd](https://remyndai.com/) - macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
 - [Saasnm AI Prompt Generator](https://saasnm.com/ai-prompt/) - Free tool for writing structured AI prompts.
 
 ## Construction and estimating
