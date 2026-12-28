@@ -40,6 +40,7 @@ A curated list of free and open-source tools for small businesses: invoicing, CR
 
 - [LibreOffice](https://www.libreoffice.org/) - Free and open-source office suite.
 - [Saasnm AI Prompt Generator](https://saasnm.com/ai-prompt/) - Free tool for writing structured AI prompts.
+- [Sofia](https://www.sofia-post.com/en) - Draft social media captions from photos and schedule up to four posts per network per month for free.
 
 ## Construction and estimating
 
