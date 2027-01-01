@@ -13,6 +13,7 @@ A curated list of free and open-source tools for small businesses: invoicing, CR
 
 ## CRM and business apps
 
+- [Leadsets](https://www.leadsets.ai/) - Find B2B prospects and enrich and verify contact and company data; includes 1,000 free enrichments plus 100 free search records, no card.
 - [Odoo Community](https://www.odoo.com/) - Open-source Community edition of a modular business suite.
 - [Saasnm SuiteCRM Guide](https://saasnm.com/blog/suitecrm-guide/) - An honest guide to what SuiteCRM does and what self-hosting takes.
 - [SuiteCRM](https://suitecrm.com/) - Open-source CRM.
